@@ -5,7 +5,7 @@
 
 **Qué hicieron ayer?**
 * Decidieron qué features para el trabajador
-* UI de las vistas de owner (falta terminar):
+* UI de las vistas de owner (falta terminar)
 
 **Qué harán hoy?**
 * UI de las vistas de los demás roles
