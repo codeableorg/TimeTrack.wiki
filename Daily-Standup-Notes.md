@@ -4,3 +4,4 @@
 - Daily Standup 2019/07/09 - no hubo
 - [Daily Standup 2019/07/10](https://github.com/codeableorg/TimeTrack/wiki/Daily-Standup-2019-07-10)
 - [Daily Standup 2019/07/11](https://github.com/codeableorg/TimeTrack/wiki/Daily-Standup-2019-07-11)
+- [Daily Standup 2019/07/16](https://github.com/codeableorg/TimeTrack/wiki/Daily-Standup-2019-07-16)
