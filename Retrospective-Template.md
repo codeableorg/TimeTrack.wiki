@@ -3,7 +3,8 @@
 
 - DiegoT
 - Brayan
-- Jonathan
+- CarlosA
+- Lían
 
 **¿Qué fue bien?**
 
